@@ -25,7 +25,7 @@
 🥇いちばんかわいかった展示
 
 https://github.com/user-attachments/assets/30b39bf6-843e-477f-b438-f592911c7a93
-↑いっぱいしゃべっていてかわいい💕
+←いっぱいしゃべっていてかわいい💕
 
 <img width="810" height="1080" alt="自主学習_山浦真綾_2026年9月28日のノート_3" src="https://github.com/user-attachments/assets/3314dbb8-1d2c-4283-9830-a83444cd8ced" />
 
